@@ -14,9 +14,7 @@ body.light-theme{--bg:#f4f7fb;--surface:#fff;--surface2:#edf2f8;--text:#172033;-
 @media(max-width:650px){.site-header{height:70px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:69px;left:0;right:0;padding:20px 5%;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-link{padding:12px 0;border-bottom:1px solid var(--line)}.theme-toggle{margin-top:12px}.hero{grid-template-columns:1fr;padding-top:55px;padding-bottom:100px}.hero h1{font-size:clamp(48px,13vw,68px);letter-spacing:-3px}.hero-visual{min-height:410px;margin-top:10px}.chip-code{left:0}.chip-star{right:0}.scroll-hint{bottom:30px}.section-block{padding-top:65px}.section-heading{display:block}.section-intro{margin-top:14px}.info-grid{grid-template-columns:1fr}.project-grid{grid-template-columns:1fr}.project-art,.placeholder-art{height:190px}.timeline-item{grid-template-columns:40px 1fr;gap:13px}.timeline-date{grid-column:2}.contact-panel{padding:55px 18px}.copy-email{display:block;margin:14px auto 0}.site-footer{padding:20px 0;flex-wrap:wrap}.site-footer p{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
-/* =====================================================
-   ENHANCED INTERACTIONS + ANDROID / TOUCH OPTIMIZATION
-   ===================================================== */
+/*ENHANCED INTERACTIONS + ANDROID / TOUCH OPTIMIZATION */
 :root { scroll-behavior: smooth; }
 html { scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
 body { min-width: 320px; overflow-x: hidden; -webkit-tap-highlight-color: transparent; }
@@ -102,4 +100,32 @@ button, .button { -webkit-appearance: none; appearance: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+
+/* PROFILE PICTURE */
+.avatar-art .profile-photo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 38%;
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.avatar-art::before,
+.avatar-art::after {
+    z-index: 1;
+    pointer-events: none;
+}
+
+.avatar-art .avatar-ring {
+    z-index: 2;
+    pointer-events: none;
+}
+
+.avatar-art .spark {
+    z-index: 3;
 }
