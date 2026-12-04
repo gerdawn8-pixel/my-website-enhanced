@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="The personal portfolio of Jones Olapani Tuplano, a Computer Science student and aspiring developer.">
+  <title>Jones Olapani Tuplano | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Jones portfolio home"><span class="brand-mark">J<span>.</span></span><span>JONES<span class="brand-muted">.DEV</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#journey">Journey</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR LEARNING & COLLABORATION</div>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>Jones Olapani<br><span>Tuplano.</span></h1>
+        <p class="hero-description">A Computer Science student who enjoys exploring technology, building things, and turning curiosity into code.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-quiet" href="#about">Get to know me <span>↓</span></a>
+        </div>
+        <div class="hero-meta"><span>📍 Catanduanes, Philippines</span><span class="meta-divider"></span><span>BS Computer Science · 2nd Year</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="profile-card">
+          <div class="profile-top"><span>PERSONAL PROFILE</span><span class="live-pill">● ONLINE</span></div>
+          <div class="avatar-art" aria-label="Decorative profile initials"><div class="avatar-ring"></div><span>JT</span><i class="spark spark-one">✦</i><i class="spark spark-two">✧</i></div>
+          <h2>Jones O. Tuplano</h2><p class="profile-role">Student <span>•</span> Learner <span>•</span> Developer in progress</p>
+          <div class="profile-stats"><div><strong>02<span>+</span></strong><small>Years learning</small></div><div><strong>∞</strong><small>Things to explore</small></div></div>
+        </div>
+        <div class="floating-chip chip-code"><span>{ }</span> Always learning</div>
+        <div class="floating-chip chip-star">✦ Curious mind</div>
+      </div>
+      <a class="scroll-hint" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-shell section-block" id="about">
+      <div class="section-heading"><div><p class="section-tag">01 / ABOUT ME</p><h2>A little about <span>who I am.</span></h2></div><p class="section-intro">More than a student ID — here's a quick look at my background, interests, and the things that keep me moving forward.</p></div>
+      <div class="about-layout">
+        <div class="about-note panel">
+          <div class="note-icon">✳</div><p class="note-label">MY MINDSET</p>
+          <h3>Learn. Build.<br><span>Improve. Repeat.</span></h3>
+          <p>I believe progress comes from staying curious, trying new things, and learning from every experience. I'm still growing as a developer, and that's part of the adventure.</p>
+          <div class="note-signature">— Jones</div>
+        </div>
+        <div class="info-grid">
+          <details class="info-card" open><summary><span class="info-icon">👤</span><span class="info-title">Personal information</span><span class="expand-icon">+</span></summary><div class="info-content">
+            <p><span>Full name</span><strong>Jones Olapani Tuplano</strong></p><p><span>Birthday</span><strong>February 1, 2007</strong></p><p><span>Age</span><strong id="ageValue">19 years old</strong></p><p><span>Location</span><strong>Burgos, Viga, Catanduanes</strong></p><p><span>Status</span><strong>Single</strong></p>
+          </div></details>
+          <details class="info-card"><summary><span class="info-icon">🎓</span><span class="info-title">Education</span><span class="expand-icon">+</span></summary><div class="info-content">
+            <p><span>School</span><strong>Catanduanes State University</strong></p><p><span>Course</span><strong>BS Computer Science</strong></p><p><span>Year level</span><strong>2nd Year</strong></p><p><span>School location</span><strong>Calatagan Proper, Virac</strong></p>
+          </div></details>
+          <details class="info-card"><summary><span class="info-icon">⌘</span><span class="info-title">Skills & interests</span><span class="expand-icon">+</span></summary><div class="info-content">
+            <p><span>Programming</span><strong>C, C++</strong></p><p><span>Concepts</span><strong>Object-oriented programming</strong></p><p><span>Interests</span><strong>Online games, chess, cooking</strong></p>
+          </div></details>
+          <details class="info-card"><summary><span class="info-icon">✧</span><span class="info-title">Experiences</span><span class="expand-icon">+</span></summary><div class="info-content">
+            <p><span>Work experience</span><strong>Municipal Office of Viga — SPES</strong></p><p><span>Life experience</span><strong>Overcoming challenges and learning from them</strong></p><p><span>Personal growth</span><strong>Learning through real-life experiences</strong></p>
+          </div></details>
+          <details class="info-card"><summary><span class="info-icon">🏆</span><span class="info-title">Achievements</span><span class="expand-icon">+</span></summary><div class="info-content">
+            <p><span>Education</span><strong>Graduated from high school</strong></p><p><span>Training</span><strong>Completed NSTP training</strong></p><p><span>College</span><strong>Passed 1st year of BS Computer Science</strong></p>
+          </div></details>
+          <details class="info-card"><summary><span class="info-icon">✉</span><span class="info-title">Contact details</span><span class="expand-icon">+</span></summary><div class="info-content">
+            <p><span>Email</span><strong><a href="mailto:jonestuplano8@gmail.com">jonestuplano8@gmail.com</a></strong></p><p><span>Facebook</span><strong>Jones O. Tuplano</strong></p><p><span>Location</span><strong>Catanduanes, Philippines</strong></p>
+          </div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="journey">
+      <div class="section-heading"><div><p class="section-tag">02 / MY JOURNEY</p><h2>Every step <span>counts.</span></h2></div><p class="section-intro">A few milestones that have helped shape the person and learner I am today.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-marker">01</div><div class="timeline-body"><span class="timeline-type">EDUCATION</span><h3>High school graduate</h3><p>Completed an important chapter of my education and prepared for the next challenge.</p></div><span class="timeline-date">MILESTONE</span></article>
+        <article class="timeline-item"><div class="timeline-marker">02</div><div class="timeline-body"><span class="timeline-type">COMMUNITY</span><h3>NSTP training completed</h3><p>Finished the National Service Training Program as part of my college journey.</p></div><span class="timeline-date">MILESTONE</span></article>
+        <article class="timeline-item"><div class="timeline-marker">03</div><div class="timeline-body"><span class="timeline-type">WORK EXPERIENCE</span><h3>Municipal Office of Viga — SPES</h3><p>Gained work experience through the Special Program for Employment of Students.</p></div><span class="timeline-date">EXPERIENCE</span></article>
+        <article class="timeline-item"><div class="timeline-marker">04</div><div class="timeline-body"><span class="timeline-type">COMPUTER SCIENCE</span><h3>Passed my first year in BSCS</h3><p>Continued into the next stage of my Computer Science studies, with more skills to learn and projects to build.</p></div><span class="timeline-date">CURRENT PATH</span></article>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="projects">
+      <div class="section-heading"><div><p class="section-tag">03 / SELECTED WORK</p><h2>Things I'm <span>building.</span></h2></div><p class="section-intro">A collection of projects and ideas. This section can grow as I create more.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-featured"><div class="project-top"><span class="project-number">PROJECT / 01</span><span class="project-arrow">↗</span></div><div class="project-art art-portfolio"><div class="mini-window"><div class="mini-dots"><i></i><i></i><i></i></div><div class="mini-layout"><div class="mini-sidebar"></div><div class="mini-content"><b></b><b></b><b></b><i></i></div></div></div><span class="art-caption">PERSONAL WEBSITE</span></div><div class="project-info"><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><h3>Personal Portfolio</h3><p>A website introducing who I am, my background, and my journey as a Computer Science student.</p></div></article>
+        <article class="project-card project-placeholder"><div class="project-top"><span class="project-number">PROJECT / 02</span><span class="project-arrow">↗</span></div><div class="placeholder-art"><span>🎮</span><div class="placeholder-orbit"></div><small>WORK IN PROGRESS</small></div><div class="project-info"><div class="project-tags"><span>IDEA</span><span>IN DEVELOPMENT</span></div><h3>Game Project</h3><p>A space reserved for a game project. More details will be added as development continues.</p></div></article>
+        <article class="project-card project-placeholder"><div class="project-top"><span class="project-number">PROJECT / 03</span><span class="project-arrow">↗</span></div><div class="placeholder-art art-question"><span>✳</span><div class="placeholder-orbit"></div><small>COMING SOON</small></div><div class="project-info"><div class="project-tags"><span>FUTURE PROJECT</span></div><h3>Something new</h3><p>A space for a future project, experiment, or idea that I want to bring to life.</p></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact">
+      <div class="contact-panel"><div class="contact-decoration">✳</div><p class="section-tag">04 / GET IN TOUCH</p><h2>Have an idea?<br><span>Let's connect.</span></h2><p class="contact-copy">For questions, project discussions, or collaboration, feel free to send me a message.</p><a class="button button-primary" href="mailto:jonestuplano8@gmail.com?subject=Hello%20Jones">Send me an email <span>↗</span></a><button class="copy-email" id="copyEmail" data-email="jonestuplano8@gmail.com">Or copy my email <span>▣</span></button><p class="copy-feedback" id="copyFeedback" aria-live="polite"></p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">J<span>.</span></span><span>JONES<span class="brand-muted">.DEV</span></span></a><p>© <span id="currentYear">2026</span> Jones Olapani Tuplano. Built with curiosity <span class="footer-heart">✦</span></p><a class="back-top" href="#home">BACK TO TOP ↑</a></footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+</body>
+</html>
